@@ -1,0 +1,10 @@
+name: ara3835
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Tactile Reading Check — accessibility evaluator for braille & tactile relief with a local checklist and exportable report (ARA 3835, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3835:
+    main: src/main.cr
